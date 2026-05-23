@@ -1,0 +1,24 @@
+﻿@model Product
+
+<div class="card" style="width:400px">
+
+    <img class="card-img-top"
+         src="/images/@Model.Image">
+
+    <div class="card-body">
+
+        <h2>@Model.ProductName</h2>
+
+        <p>@Model.Description</p>
+
+        <p>
+            <strong>ID:</strong> @Model.Id
+        </p>
+
+        <a asp-action="Index"
+           class="btn btn-primary">
+            Back
+        </a>
+
+    </div>
+</div>
